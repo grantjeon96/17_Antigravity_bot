@@ -1,0 +1,16 @@
+# macOS system files
+.DS_Store
+._*
+
+# VS Code settings
+.vscode/
+
+# Telegram Bridge config & runtime
+telegram-bridge/config.json
+telegram-bridge/queue/
+telegram-bridge/bridge.log
+telegram-bridge/.bridge.pid
+telegram-bridge/__pycache__/
+telegram-bridge/*.pyc
+telegram-bridge/.env
+telegram-bridge/.last_user_activity

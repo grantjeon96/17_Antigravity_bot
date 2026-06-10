@@ -1,0 +1,8 @@
+# Telegram Bridge
+.bridge.pid
+bridge.log
+config.json
+queue/
+__pycache__/
+*.pyc
+.env
